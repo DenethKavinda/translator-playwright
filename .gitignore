@@ -25,14 +25,12 @@ pip-wheel-metadata/
 htmlcov/
 
 # Editor / IDE
-.vscode/
 .idea/
 
 # macOS
 .DS_Store
 
 # dotenv
-.env
 
 # Jupyter
 .ipynb_checkpoints/
@@ -56,3 +54,5 @@ htmlcov/
 .venv/
 __pycache__/
 *.zip
+config.bat
+node_modules
